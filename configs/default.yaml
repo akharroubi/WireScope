@@ -1,0 +1,49 @@
+tile:
+  tile_length_m: 500.0
+  tile_overlap_m: 10.0
+  voxel_size: 0.10
+  display_max_points: 3000000
+
+corridor:
+  buffer_distance_m: 30.0
+  densify_step_m: 0.5
+  ground_grid_size_m: 1.0
+
+pole:
+  pole_class: 7
+  wire_class: 5
+  connectivity_radius_m: 2.0
+  min_height_m: 5.0
+  max_height_m: 50.0
+  max_xy_spread_m: 4.0
+  wire_proximity_radius_m: 10.0
+  min_points: 10
+
+catenary:
+  ransac_iterations: 500
+  inlier_threshold_m: 0.3
+  attract_radius_m: 0.5
+  min_inliers: 10
+  max_sag_m: 30.0
+  min_sag_m: 0.1
+  max_rmse_m: 1.0
+  min_span_coverage: 0.5
+
+encroachment:
+  critical_distance_m: 3.0
+  warning_distance_m: 5.0
+  min_veg_hag_m: 1.0
+  ground_class: 1
+
+auto_fit:
+  section_step_m: 20.0
+  section_half_width_m: 3.0
+  margin_frac: 0.10
+  dbscan_eps_m: 0.6
+  dbscan_min_samples: 3
+  max_match_distance_m: 2.0
+  min_continuity: 0.4
+  max_wires_per_span: 12
+  min_wire_points: 5
+
+n_jobs: -1
